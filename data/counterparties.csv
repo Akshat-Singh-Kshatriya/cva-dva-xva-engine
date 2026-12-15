@@ -1,0 +1,8 @@
+name,sector,rating,cds_5y_bp,recovery,csa_id
+Own credit (the Bank),Financials,A,95.0,0.4,
+Dealer Alpha,Financials,A,65.0,0.4,CSA-1
+Dealer Beta,Financials,BBB,110.0,0.4,CSA-2
+Gamma Manufacturing,Corporates,BBB,,0.4,
+Delta Shipping,Corporates,BB,,0.4,
+Epsilon Utilities,Corporates,A,,0.4,
+Zeta Retail,Corporates,B,420.0,0.4,

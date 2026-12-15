@@ -1,0 +1,3 @@
+csa_id,threshold_cpty,threshold_own,mta,mpor_days
+CSA-1,0.0,0.0,500000.0,10
+CSA-2,5000000.0,5000000.0,1000000.0,10
